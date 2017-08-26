@@ -1,6 +1,6 @@
-Welcome to the Watershed Change log!
+#Welcome to the Watershed Change log!
 
-08/25/2017 - a7aadb082297f9b2ffd3a0767e7237e032ea74e0
+###08/25/2017 - a7aadb082297f9b2ffd3a0767e7237e032ea74e0
 
 1. added a text view to the Hue dialog to display an error status
 2. added a constraint check on the lower and upper bounds on the hue ranges, to make sure the lower bound is less than the upper bound
