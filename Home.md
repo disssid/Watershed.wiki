@@ -11,3 +11,13 @@
 
 
 ***
+
+***
+
+### 08/30/2017 - b8080d4a25aebb71b5839cc21e74de8bf3526e75
+
+1. changed the two seek bars in the Hue range selection layout to a range layout
+2. range slider used is from repo https://github.com/apptik/MultiSlider
+3. set the range slider constraints
+
+***
